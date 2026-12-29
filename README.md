@@ -5,7 +5,7 @@
 ## 설치
 
 ```bash
-go install github.com/janghanul090801/goascii
+go install github.com/hanull09/goascii
 ```
 
 ## 빌드

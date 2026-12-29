@@ -1,4 +1,4 @@
-module github.com/janghanul090801/goascii
+module github.com/hanull09/goascii
 
 go 1.24.1
 
